@@ -5,6 +5,8 @@ Entrega del Modulo 7 del proyecto e-commerce.
 ## Datos de la entrega
 
 - Autor/a: Fabian Umaña
+- Nombre del repositorio: m7-ecommerce-luna-store
+- Rama principal: main
 - Repositorio GitHub: https://github.com/Manya-84/m7-ecommerce-luna-store
 
 ## Objetivo del proyecto
