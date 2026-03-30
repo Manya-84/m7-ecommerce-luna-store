@@ -1,2 +1,4 @@
 node_modules/
 .env
+npm-start.stdout.log
+npm-start.stderr.log
